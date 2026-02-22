@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeAlpha Internship Completion</title>
+  <link rel="stylesheet" href="../style.css" />
+  <script>
+    function toggleCertificate() {
+      const embedContainer = document.getElementById('certificate-preview');
+      embedContainer.classList.toggle('hidden');
+    }
+  </script>
+  <style>
+    .hidden { display: none; }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <h1>CodeAlpha Internship Completion</h1>
+      <nav><a href="../index.html">← Back to Portfolio</a></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Internship Overview</h2>
+      <p>I completed my internship at <strong>CodeAlpha</strong>, where I worked on full-stack development projects, gaining hands-on experience in web applications using Django, Express.js, and Node.js.</p>
+    </section>
+
+    <section>
+      <h2>Skills Developed</h2>
+      <ul>
+        <li>Full-Stack Web Development</li>
+        <li>RESTful API Development</li>
+        <li>Database Design and Integration (MongoDB, MySQL)</li>
+        <li>User Authentication & Session Management</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Certificate</h2>
+      <button class="btn" onclick="toggleCertificate()">📄 View My Certificate</button>
+
+      <div id="certificate-preview" class="hidden" style="margin-top: 2rem;">
+        <embed src="../Internship/codealpha.pdf" type="application/pdf" width="100%" height="600px">
+        <p>Your browser does not support PDFs. <a href="../Internship/codealpha.pdf" target="_blank">Download the certificate</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Nandhini K. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>
